@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Output files
+output/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+!test_videos/*.mp4
+!test_videos/*.mkv
+
+# Subtitle files (except examples)
+*.srt
+*.vtt
+*.ass
+!examples/*.srt
+!examples/*.vtt
+!examples/*.ass
+
+# Audio files
+*.wav
+*.mp3
+*.aac
+*.flac
+
+# Whisper model cache
+~/.cache/whisper/
+
+# Configuration
+.video_subtitle.yaml
+*.local.yaml
+
+# Logs
+*.log
+
+# Test videos (too large for git)
+test_videos/

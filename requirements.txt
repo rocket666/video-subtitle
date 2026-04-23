@@ -1,0 +1,11 @@
+openai-whisper>=20231117
+ffmpeg-python>=0.2.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+pysrt>=1.1.2
+webvtt-py>=0.4.6
+ass>=0.5.2
+click>=8.1.0
+tqdm>=4.66.0
+pyyaml>=6.0
+numpy>=1.24.0
